@@ -1,6 +1,8 @@
 const express = require("express");
 
 const app = express();
+dotenv.config();
+const PORT = process.env.PORT
 app.use(express.json());
 
 // Sample data
@@ -80,6 +82,6 @@ app.get("/secure-data", (req, res) => {
 });
 
 
-app.listen(3000, () => {
-  console.log("Server running on port 3000");
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
